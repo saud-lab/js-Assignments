@@ -1,0 +1,20 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.card{
+    background-color: rgb(197, 188, 188);
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px black;
+    align-items: center;
+    padding: 5px;
+}
+.card-title{
+text-align: center;
+text-decoration: underline;
+color: red;
+}
+.B-tshirt,.W-tshirt,.quan-b-shirt,.quan-w-shirt,.charges,.total{
+    text-align: center;
+}
